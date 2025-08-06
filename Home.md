@@ -8,7 +8,7 @@ Go React Admin是一个基于前后端分离架构的现代化管理系统，专
 
 主要功能包括权限管理、用户管理、角色管理、菜单管理、API管理、日志管理等，适用于各种企业级应用场景。
 
-## 预览图
+![预览图](https://raw.githubusercontent.com/wXwcoder/go-react-admin/refs/heads/main/preview.jpg)
 
 ![系统预览图](preview.jpg)
 
